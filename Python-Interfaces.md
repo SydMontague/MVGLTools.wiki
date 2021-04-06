@@ -31,11 +31,11 @@ Performs synchronous en-/decryption of the given `sourceFile` and saves it into 
 # MBE Archives (Game Data)
 
 ## void extractMBE(sourcePath, targetPath)
-Extracts the MBE file or folder containing them given by `sourcePath` into `targetPath`.
+Extracts the MBE file or folder containing them given by `sourcePath` into `targetPath`.  
 **The `structures` folder must be at the root of your execution context for this to work.**
 
 ## void packMBE(sourcePath, targetFile)
-Packs the given MBE folder given by `sourcePath` into an MBE saved into `targetFile`.
+Packs the given MBE folder given by `sourcePath` into an MBE saved into `targetFile`.  
 **The `structures` folder must be at the root of your execution context for this to work.**
 
 # AFS2 Archives (Audio Files)
