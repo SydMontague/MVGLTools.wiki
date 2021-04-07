@@ -1,4 +1,6 @@
-To use the Python interface place the DSCSTools.pyd (renamed .dll) or DSCSTools.so in a folder where your program finds it as a viable module (such as the root folder).
+To use the Python interface place the DSCSTools.pyd (renamed .dll) or DSCSTools.so in a folder where your program finds it as a viable module (such as the root folder). 
+
+If you plan to use the pre-build binary you will have to use Python 3.8. Other versions require the library to be recompiled.
 
 Using `import DSCSTools` gives you access to the following functions:
 
